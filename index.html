@@ -15,7 +15,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
+  /* ---------- single-column layout ---------- */
+  .wrap{display:block;max-width:768px;min-height:0;padding:72px 24px 48px}
+  .side{display:block;position:static;max-height:none;padding:0}
+  .nav{display:none}
+  .social{margin-top:28px}
+  main{padding:44px 0 0}
+  section{margin-bottom:48px}
+  .sec-head{position:static;width:auto;height:auto;margin:0 0 20px;padding:0;overflow:visible;clip:auto;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .sec-head h2{font-size:24px;line-height:1.3;letter-spacing:-.02em;text-transform:none}
+  footer{padding-bottom:0}
+  @media(max-width:639px){
+    .wrap{padding:40px 20px}
+    .social{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .social a{justify-content:center;width:100%;padding:12px 4px}
+    .social a svg{display:none}
+    .social .mail{grid-column:1/-1}
+    .social .mail img{margin:0 auto}
+    main{padding-top:36px}
+  }
   :root{
     --bg-hi:#fdf3f5;--bg-mid:#f9e1e6;--bg-lo:#f4c9d2;
     --head:#111;--text:#111;--muted:#333;
